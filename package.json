@@ -1,0 +1,1 @@
+{"description":"Ember Isle — a tiny original survival game. Entry for the make.fun best-survival-game bounty.","devDependencies":{"playwright-core":"^1.65.1"},"license":"MIT","name":"ember-isle","private":true,"scripts":{"dossier":"MAKEFUN_OUTPUT_DIR=out node main.ts","shots":"node scripts/shots.mjs","smoke":"node scripts/smoke.mjs"},"type":"module","version":"1.0.0"}
